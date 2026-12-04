@@ -39,6 +39,11 @@ a {
     margin-left: 390px;
 }
 
+.slideshow {
+  margin-left: 390px;
+  max-width: 70%;
+}
+
 .button {
     font-size: 18px;
     color: #C7C4C4;
@@ -144,7 +149,16 @@ p {
     transform: translateX(0);
 }
 
-
+.social {
+  margin-left: 390px;
+  margin-bottom: 50px;
+}
+.social a {
+  margin-left: 15px;
+}
+.social h2 {
+  margin-left: 15px;
+}
 
 
 .video {
@@ -283,6 +297,10 @@ p {
 
 
 @media screen and (orientation: portrait) {
+  .social {
+    margin-left: 0px;
+  }
+
   body {
     background-color: #1C1C1C;
   }
@@ -306,6 +324,12 @@ p {
    
   img {
     margin-left: auto;
+  }
+
+  .slideshow {
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 70%;
   }
 
   .sidenav {
